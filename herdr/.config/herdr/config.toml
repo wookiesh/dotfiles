@@ -1,0 +1,47 @@
+onboarding = false
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+[ui]
+show_agent_labels_on_pane_borders = true
+agent_panel_sort = "priority"
+prompt_new_tab_name = false
+window_title = "{workspace}: {tab}"
+pane_outer_borders = false
+pane_gaps=true
+pane_borders=true
+accent = "#cba6f7"
+status_indicators = "symbols"
+hide_tab_bar_when_single_tab = true
+
+[keys]
+prefix = "cmd+b"
+next_tab = "alt+tab"
+previous_tab = "alt+shift+tab"
+cycle_pane_next = "cmd+j"
+cycle_pane_previous = "cmd+shift+j"
+focus_agent = "cmd+alt+1..9"
+new_tab = "cmd+t"
+split_vertical = "cmd+d"
+split_horizontal = "cmd+shift+d"
+focus_pane_left = "cmd+alt+left"
+focus_pane_down = "cmd+alt+down"
+focus_pane_up = "cmd+alt+up"
+focus_pane_right = "cmd+alt+right"
+zoom = "cmd+shift+enter"
+switch_tab = "cmd+1..9"
+
+[[keys.command]]
+key = "prefix+alt+g"
+type = "popup"
+command = "/opt/homebrew/bin/lazygit"
+width = "80%"
+height = "80%"
+
+[[keys.command]]
+key = "prefix+alt+b"
+type = "popup"
+command = "/opt/homebrew/bin/btop"
+width = 160
+height = 50

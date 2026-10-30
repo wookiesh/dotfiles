@@ -1,0 +1,37 @@
+shell-integration-features = no-ssh-env,no-ssh-terminfo
+macos-option-as-alt = left
+font-family = "FiraCode Nerd Font Mono"
+font-size = 12
+
+# Libère ces raccourcis natifs (nouvel onglet / splits) pour que Herdr
+# les reçoive directement et gère lui-même tabs/panes à l'intérieur.
+keybind = super+t=unbind
+keybind = super+d=unbind
+keybind = super+shift+d=unbind
+keybind = ctrl+tab=unbind
+keybind = ctrl+shift+tab=unbind
+keybind = super+alt+arrow_up=unbind
+keybind = super+alt+arrow_down=unbind
+keybind = super+alt+arrow_left=unbind
+keybind = super+alt+arrow_right=unbind
+keybind = super+shift+enter=unbind
+keybind = super+j=unbind
+keybind = super+shift+j=unbind
+keybind = super+1=unbind
+keybind = super+digit_1=unbind
+keybind = super+2=unbind
+keybind = super+digit_2=unbind
+keybind = super+3=unbind
+keybind = super+digit_3=unbind
+keybind = super+4=unbind
+keybind = super+digit_4=unbind
+keybind = super+5=unbind
+keybind = super+digit_5=unbind
+keybind = super+6=unbind
+keybind = super+digit_6=unbind
+keybind = super+7=unbind
+keybind = super+digit_7=unbind
+keybind = super+8=unbind
+keybind = super+digit_8=unbind
+keybind = super+9=unbind
+keybind = super+digit_9=unbind
